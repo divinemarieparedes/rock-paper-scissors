@@ -4,6 +4,6 @@ An animated Rock Paper Scissors game against the computer, with a countdown, fli
 Part of the portfolio of Divine Marie D. Paredes.
 
 **Live:** https://divinemarieparedes.github.io/rock-paper-scissors/
-**Portfolio:** https://divinemarieparedes.github.io/portfolio/
+**Portfolio:** https://divinemarieparedes.github.io/curriculum-vitae/
 
 Built with HTML, CSS and JavaScript (no libraries).
